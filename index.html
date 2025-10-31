@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seitenov Agro Group — Современная агрокомпания</title>
+  <meta name="description" content="Seitenov Agro Group — современная агрокомпания на 52 000 га. Растениеводство, аренда техники, бутилированная вода, агротуризм. Надёжный партнёр в Казахстане." />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Seitenov Agro Group" />
+  <meta property="og:description" content="Современная агрокомпания на 52 000 га. Растениеводство, аренда техники, бутилированная вода, агротуризм." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/og-image.jpg" />
+  <meta property="og:url" content="https://seitenovagro.kz" />
+  <link rel="icon" href="favicon.ico" />
+
+  <style>
+    /* =========== Reset & base =========== */
+    :root{
+      --accent:#1f7a3a;
+      --accent-2:#2d9f4a;
+      --muted:#6b7280;
+      --bg:#ffffff;
+      --container:1100px;
+      --radius:10px;
+      --glass: rgba(255,255,255,0.6);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      color:#0f1724;
+      background:linear-gradient(180deg,#f7fbf7 0%, #f1f6f1 100%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .wrap{max-width:var(--container);margin:0 auto;padding:24px}
+
+    /* =========== Header =========== */
+    header{
+      background:rgba(255,255,255,0.7);
+      backdrop-filter: blur(6px);
+      position:sticky; top:0; z-index:40;
+      border-bottom:1px solid rgba(15,23,36,0.06);
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700}
+    .logo{
+      width:48px;height:48px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px;
+      box-shadow:0 6px 18px rgba(31,122,58,0.12);
+    }
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;align-items:center}
+    nav a{color:inherit;text-decoration:none;font-weight:600;font-size:15px}
+    .cta{background:var(--accent);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700}
+
+    /* mobile */
+    .menu-btn{display:none;border:0;background:none;font-size:20px}
+    @media (max-width:880px){
+      nav ul{display:none}
+      .menu-btn{display:block}
+    }
+
+    /* =========== Hero =========== */
+    .hero{
+      display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:48px 0;
+    }
+    .hero-left h1{font-size:36px;margin:0 0 12px}
+    .kicker{display:inline-block;background:rgba(31,122,58,0.1);color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:700;margin-bottom:12px}
+    .lead{color:var(--muted);margin-bottom:18px}
+    .stats{display:flex;gap:10px;flex-wrap:wrap}
+    .stat{background:linear-gradient(180deg,#fff,#f7fff7);padding:12px;border-radius:10px;min-width:120px;box-shadow:0 6px 20px rgba(12,40,12,0.04)}
+    .stat b{display:block;font-size:18px}
+    .hero-right{
+      border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(15,23,36,0.08);
+      background:linear-gradient(180deg,#e9f7ea,#ffffff);
+      padding:18px;
+    }
+    .card{background:white;padding:16px;border-radius:10px}
+    .card h3{margin:0 0 8px}
+
+    /* =========== Sections =========== */
+    section{padding:36px 0;border-top:1px solid rgba(15,23,36,0.03)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .feature{background:white;padding:18px;border-radius:12px;box-shadow:0 8px 22px rgba(12,40,12,0.04)}
+    .feature h4{margin:0 0 10px}
+
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr; padding:28px 0}
+      .grid-3{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      .wrap{padding:16px}
+    }
+
+    /* =========== Contact form =========== */
+    form{display:grid;gap:10px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6ece6;background:#fbfffb}
+    button[type="submit"]{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;border:0;font-weight:700}
+
+    footer{padding:28px 0;color:var(--muted);font-size:14px}
+    .small{font-size:13px;color:var(--muted)}
+    a.inline{color:var(--accent);text-decoration:none;font-weight:700}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <div class="logo">SA</div>
+      <div>
+        <div style="font-size:15px">Seitenov Agro Group</div>
+        <div class="small">52 000 га — Современное земледелие</div>
+      </div>
+    </div>
+
+    <nav>
+      <button class="menu-btn" id="menuBtn">☰</button>
+      <ul id="navList">
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#services">Направления</a></li>
+        <li><a href="#land">Земли и техника</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <a class="cta" href="#contact">Связаться</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-left">
+      <span class="kicker">Экологичное сельское хозяйство</span>
+      <h1>Seitenov Agro Group — развитие агробизнеса на 52 000 га</h1>
+      <p class="lead">Мы объединяем традиции и технологии: крупные площади, современная техника, артезианская вода и ответственный подход к природе. Поставки, агросервис, переработка и агротуризм.</p>
+
+      <div class="stats">
+        <div class="stat"><b>52 000+ га</b><span class="small">Плодородных земель</span></div>
+        <div class="stat"><b>Собственная техника</b><span class="small">Комбайны, тракторы, прицепы</span></div>
+        <div class="stat"><b>Артезианская вода</b><span class="small">Для полива и бутылирования</span></div>
+      </div>
+
+      <div style="margin-top:18px">
+        <a class="cta" href="#contact" style="margin-right:10px">Запросить коммерческое предложение</a>
+        <a href="#land" style="padding:10px 14px;border-radius:8px;background:transparent;border:1px solid rgba(15,23,36,0.06);text-decoration:none;color:inherit">Узнать больше</a>
+      </div>
+    </div>
+
+    <aside class="hero-right">
+      <div class="card">
+        <h3>Услуги</h3>
+        <p class="small">Мы предлагаем полный цикл: от обработки земли до логистики и переработки.</p>
+        <ul style="margin:12px 0 0;padding-left:18px;color:var(--muted)">
+          <li>Выращивание зерновых и масличных</li>
+          <li>Аренда и услуги агротехники</li>
+          <li>Бутилированная вода — производство</li>
+          <li>Агротуризм и прогулки верхом</li>
+        </ul>
+      </div>
+      <div style="height:12px"></div>
+      <div class="card">
+        <h3>Контакты</h3>
+        <p class="small">Телефон: <b>+7 (705)777-77-77</b><br> Email: <b>info@seitenovagro.kz</b></p>
+        <p style="margin:10px 0 0"><a class="inline" href="#contact">Оставить заявку</a></p>
+      </div>
+    </aside>
+  </section>
+
+  <section id="about">
+    <div style="display:flex;justify-content:space-between;gap:18px;align-items:flex-start">
+      <div style="flex:1;min-width:280px">
+        <h2>О компании</h2>
+        <p>Seitenov Agro Group — современная агрокомпания, управляющая более чем 52 000 гектарами плодородных земель. Наша миссия — производить качественную и экологически чистую продукцию, внедряя точные сельскохозяйственные практики и эффективную логистику.</p>
+        <p class="small">Мы готовы к партнёрству, инвестициям и долгосрочным контрактам на поставку сельхозпродукции.</p>
+      </div>
+
+      <div style="width:360px">
+        <img src="images/fields.jpg" alt="Поля" style="width:100%;border-radius:12px;display:block;box-shadow:0 12px 30px rgba(12,40,12,0.06)">
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>Направления</h2>
+    <div class="grid-3" style="margin-top:14px">
+      <div class="feature">
+        <h4>Растениеводство</h4>
+        <p class="small">Зерновые, масличные культуры и кормовые посевы — с применением технологий точного земледелия.</p>
+      </div>
+      <div class="feature">
+        <h4>Агросервис и аренда техники</h4>
+        <p class="small">Предоставляем современные комбайны, тракторы и услуги по обработке земли для партнёров.</p>
+      </div>
+      <div class="feature">
+        <h4>Бутилирование воды</h4>
+        <p class="small">Чистая артезианская вода из скважин — направление по переработке и бутилированию.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="land">
+    <h2>Земли и техника</h2>
+    <div class="grid-2" style="margin-top:14px">
+      <div class="feature">
+        <h4>Поля и орошение</h4>
+        <p class="small">Разнообразные агроклиматические зоны, современные схемы севооборота и система водоснабжения с артезианскими скважинами.</p>
+      </div>
+      <div class="feature">
+        <h4>Парковый фонд техники</h4>
+        <p class="small">Мощная техника для посева, уборки и транспортировки — ваш партнёр по контрактным работам и услугам.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Связаться</h2>
+    <div style="display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:12px">
+      <div>
+        <!-- Пример формы: можно подключить Formspree или другой обработчик -->
+        <!-- Для Formspree: action="https://formspree.io/f/your-id" method="POST" -->
+        <form action="https://formspree.io/f/your-id" method="POST">
+          <label>Имя<input type="text" name="name" required placeholder="Имя и фамилия"></label>
+          <label>Email<input type="email" name="email" required placeholder="email@domain.kz"></label>
+          <label>Телефон<input type="tel" name="phone" placeholder="+7 (7XX) XXX-XX-XX"></label>
+          <label>Сообщение<textarea name="message" rows="5" placeholder="Коротко о запросе"></textarea></label>
+          <input type="hidden" name="_subject" value="Заявка с сайта Seitenov Agro Group">
+          <button type="submit">Отправить заявку</button>
+        </form>
+        <p class="small" style="margin-top:10px">Или напиши на <b>info@seitenovagro.kz</b></p>
+      </div>
+
+      <div class="feature">
+        <h4>Офис</h4>
+        <p class="small"><b>Город:</b> Алматы<br><b>Телефон:</b> +7 (705)777-77-77<br><b>Email:</b> info@seitenovagro.kz</p>
+        <div style="height:12px"></div>
+        <h4>Работа с партнёрами</h4>
+        <p class="small">Предложения по сотрудничеству и коммерческие запросы отправляйте на <b>partners@seitenovagro.kz</b></p>
+      </div>
+    </div>
+  </section>
+
+  <footer style="margin-top:18px">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+      <div class="small">© <strong>Seitenov Agro Group</strong> — 2025. Все права защищены.</div>
+      <div class="small">Разработка &nbsp;•&nbsp; Контакты: <a class="inline" href="mailto:info@seitenovagro.kz">info@seitenovagro.kz</a></div>
+    </div>
+  </footer>
+</main>
+
+<script>
+  // Простая моб. навигация
+  (function(){
+    const btn = document.getElementById('menuBtn');
+    const nav = document.getElementById('navList');
+    let open = false;
+    btn.addEventListener('click', () => {
+      open = !open;
+      nav.style.display = open ? 'flex' : 'none';
+      nav.style.flexDirection = 'column';
+      nav.style.background = 'white';
+      nav.style.position = 'absolute';
+      nav.style.right = '24px';
+      nav.style.top = '64px';
+      nav.style.padding = '12px';
+      nav.style.borderRadius = '10px';
+      nav.style.boxShadow = '0 14px 36px rgba(15,23,36,0.12)';
+    });
+
+    // Smooth anchor scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth',block:'start'}); }
+        if(window.innerWidth<=880){ nav.style.display='none'; open=false; }
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
